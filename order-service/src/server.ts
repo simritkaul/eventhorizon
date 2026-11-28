@@ -106,7 +106,7 @@ async function main(): Promise<void> {
     const event: OrderCreatedEvent = {
       eventId: randomUUID(),
       eventType: "OrderCreated",
-      occuredAt: new Date().toISOString(),
+      occurredAt: new Date().toISOString(),
       data: {
         orderId,
         customerId: result.customerId,

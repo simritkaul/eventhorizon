@@ -7,7 +7,7 @@ export interface OrderItem {
 export interface OrderCreatedEvent {
   eventId: string;
   eventType: "OrderCreated";
-  occuredAt: string;
+  occurredAt: string;
   data: {
     orderId: string;
     customerId: string;
